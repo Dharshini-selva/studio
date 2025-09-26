@@ -1,3 +1,58 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "hero",
+      "description": "A vibrant image of diverse people communicating and learning together, representing inclusivity.",
+      "imageUrl": "https://images.unsplash.com/photo-1586503452950-997923af27f9?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxoYXBweSUyMGNoaWxkJTIwbGVhcm5pbmd8ZW58MHx8fHwxNzU4ODcxMzE2fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "happy child learning"
+    },
+    {
+      "id": "namaste",
+      "description": "The sign for 'Namaste' in Gujarati Sign Language.",
+      "imageUrl": "https://images.unsplash.com/photo-1683225831293-6d289c20e963?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8aGFuZCUyMGdlc3R1cmUlMjBoZWxsb3xlbnwwfHx8fDE3NTg4NzEzMTZ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "hand gesture hello"
+    },
+    {
+      "id": "water",
+      "description": "The sign for 'Water' in Gujarati Sign Language.",
+      "imageUrl": "https://images.unsplash.com/photo-1606619353146-a7732c58345d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxoYW5kJTIwZ2VzdHVyZSUyMHdhdGVyfGVufDB8fHx8MTc1ODg3MTMxNnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "hand gesture water"
+    },
+    {
+      "id": "school",
+      "description": "The sign for 'School' in Gujarati Sign Language.",
+      "imageUrl": "https://images.unsplash.com/photo-1737567553041-734d17911329?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8aGFuZCUyMGdlc3R1cmUlMjBzY2hvb2x8ZW58MHx8fHwxNzU4ODcxMzE2fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "hand gesture school"
+    },
+    {
+      "id": "student",
+      "description": "Icon representing a student.",
+      "imageUrl": "https://images.unsplash.com/photo-1757143137415-0790a01bfa6d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxzdHVkZW50JTIwaWNvbnxlbnwwfHx8fDE3NTg4NzEzMTZ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "student icon"
+    },
+    {
+      "id": "teacher",
+      "description": "Icon representing a teacher.",
+      "imageUrl": "https://images.unsplash.com/photo-1746513399803-e988cc54e812?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHx0ZWFjaGVyJTIwaWNvbnxlbnwwfHx8fDE3NTg4NzEzMTZ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "teacher icon"
+    },
+    {
+      "id": "parent",
+      "description": "Icon representing a parent.",
+      "imageUrl": "https://images.unsplash.com/photo-1638517314878-1d27e7d6ae1d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxwYXJlbnQlMjBpY29ufGVufDB8fHx8MTc1ODg3MTMxNnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "parent icon"
+    },
+    {
+      "id": "hr",
+      "description": "Icon representing an HR professional.",
+      "imageUrl": "https://images.unsplash.com/photo-1740059020488-ba2541d7f907?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8cHJvZmVzc2lvbmFsJTIwaWNvbnxlbnwwfHx8fDE3NTg4NzEzMTZ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "professional icon"
+    },
+    {
+      "id": "guest",
+      "description": "Icon representing a guest user.",
+      "imageUrl": "https://images.unsplash.com/photo-1679930961916-70b9acb80b4b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxndWVzdCUyMGljb258ZW58MHx8fHwxNzU4ODcxMzE2fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "guest icon"
+    }
+  ]
 }
